@@ -36,12 +36,21 @@ Inherited from the original project — screenshots from its README, same island
 - **Notes**, with folders for both notes and tasks
 - **Smooth drag-to-reorder** in both lists
 - **Task links** that open a file or a URL
-- **File tray** for files you want to reach from the island
-- **Hidden tray icons** you can show and control from inside the island
-- **Fullscreen auto-hide** — the island gets out of the way during video
-- **Safe storage** — atomic writes, three rotating backups, and a refusal to
+- **Volume mixer** tab (per-app volume sliders and mute)
+- **Hidden tray icons** tab (view and launch running tray apps; optional taskbar control)
+- **Safe storage** — atomic writes, two rotating backups, and a refusal to
   save over a list that could not be read (see *Your data* below)
 - **JSON export** of every task and note
+
+## Network & external servers
+
+Lagoon only contacts external servers for the modules below (plain HTTPS GET):
+
+| Host | What is sent | When | Setting to disable |
+| :--- | :--- | :--- | :--- |
+| `wttr.in` | City name (or IP geolocation if blank) | 3 s after start, then every 15 min | **Weather module** (on by default) |
+| `lrclib.net` | Track title, artist, album, duration | While a lyrics view is open | **Lyrics module** (off by default) |
+| `en.wiktionary.org`, `api.dictionaryapi.dev`, `en.wikipedia.org` | Your submitted search text | Only on Quick Lookup submit | **Quick Lookup** (off by default) |
 
 ## Install
 
@@ -80,6 +89,11 @@ What the storage layer guarantees:
 - An empty list is written as an empty list, never as a deleted file.
 - Unchanged data is not rewritten, so repeated actions cannot rotate a good
   backup out of existence.
+
+Enabling **Hidden Icons - control from the island** (off by default) lets you
+toggle `IsPromoted` in `HKCU\Control Panel\NotifyIconSettings\<key>`. That
+change is written to Explorer's tray settings permanently and remains after
+Lagoon is disabled or removed.
 
 ## Known limitations
 
