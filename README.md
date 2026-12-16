@@ -49,7 +49,7 @@ Lagoon only contacts external servers for the modules below (plain HTTPS GET):
 | Host | What is sent | When | Setting to disable |
 | :--- | :--- | :--- | :--- |
 | `wttr.in` | City name (or IP geolocation if blank) | 3 s after start, then every 15 min | **Weather module** (on by default) |
-| `lrclib.net` | Track title, artist, album, duration | While a lyrics view is open | **Lyrics module** (off by default) |
+| `lrclib.net` | Track title, artist, album, duration | While any lyrics view is open | **Lyrics module**, **Lyrics in the media tab**, and right-click **Collapsed lyrics** (all off by default) |
 | `en.wiktionary.org`, `api.dictionaryapi.dev`, `en.wikipedia.org` | Your submitted search text | Only on Quick Lookup submit | **Quick Lookup** (off by default) |
 
 ## Install
@@ -100,9 +100,9 @@ Lagoon is disabled or removed.
 - **Notifications on the island are off by default.** Windows toasts on the
   island are still being fixed; turn them on in the mod settings if you want
   to try them. Task reminders are separate and work.
-- **Hooking Explorer's tray is fragile.** Windows feature updates change those
-  internals without notice. If tray icons misbehave after an update, disable
-  that module first.
+- **Hidden Icons reads Explorer's tray registry keys.** Windows feature updates
+  can change those keys; disable the **Hidden Icons tab** first if icons
+  misbehave after an update.
 - Tasks and notes are held in memory and written on change; there is no
   cross-device sync.
 - No installer, no update channel: you update by replacing the mod source.
