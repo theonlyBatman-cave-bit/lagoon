@@ -4,6 +4,8 @@ A pill that sits at the top of your Windows screen and opens into tasks, notes,
 folders, reminders, media controls and system readouts. Click it, scroll it, and
 it gets out of the way during fullscreen video.
 
+![Lagoon expanded over the desktop](img/upstream/desktop.png)
+
 > **Modified build.** Lagoon is a modified version of
 > [Dynamic Island for Windows](https://github.com/devcode90/Dynamic-Island-for-Windows)
 > by **Himanshu** ([@devcode90](https://github.com/devcode90)), used under the MIT
@@ -21,6 +23,12 @@ it gets out of the way during fullscreen video.
 | <img src="img/tasks-list.png" width="380"> | <img src="img/tasks-add.png" width="380"> |
 | **Notes** | **Volume mixer** |
 | <img src="img/notes-add.png" width="380"> | <img src="img/mixer.png" width="380"> |
+
+Inherited from the original project — screenshots from its README, same island:
+
+| Media | Clipboard |
+|---|---|
+| <img src="img/upstream/media-v2.png" width="380"> | <img src="img/upstream/clipboard-tab.png" width="380"> |
 
 ## What this build adds
 
