@@ -4,7 +4,7 @@ A pill that sits at the top of your Windows screen and opens into tasks, notes,
 folders, reminders, media controls and system readouts. Click it, scroll it, and
 it gets out of the way during fullscreen video.
 
-![Lagoon expanded over the desktop](img/upstream/desktop.png)
+![Lagoon open over the desktop](img/tasks.png)
 
 > **Modified build.** Lagoon is a modified version of
 > [Dynamic Island for Windows](https://github.com/devcode90/Dynamic-Island-for-Windows)
@@ -18,17 +18,17 @@ it gets out of the way during fullscreen video.
 
 ## Screens
 
-| Tasks | Add a task |
+| Add a task | Add a note |
 |---|---|
-| <img src="img/tasks-list.png" width="380"> | <img src="img/tasks-add.png" width="380"> |
+| <img src="img/task-add.png" width="420"> | <img src="img/note-add.png" width="420"> |
 | **Notes** | **Volume mixer** |
-| <img src="img/notes-add.png" width="380"> | <img src="img/mixer.png" width="380"> |
+| <img src="img/notes.png" width="420"> | <img src="img/mixer.png" width="420"> |
 
 Inherited from the original project — screenshots from its README, same island:
 
-| Media | Clipboard |
-|---|---|
-| <img src="img/upstream/media-v2.png" width="380"> | <img src="img/upstream/clipboard-tab.png" width="380"> |
+| Media | Clipboard | Over the desktop |
+|---|---|---|
+| <img src="img/upstream/media-v2.png" width="280"> | <img src="img/upstream/clipboard-tab.png" width="280"> | <img src="img/upstream/desktop.png" width="280"> |
 
 ## What this build adds
 
