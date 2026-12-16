@@ -11,7 +11,9 @@
 // ==/WindhawkMod==
 
 // Modified from "Dynamic Island for Windows" by Himanshu (github.com/devcode90),
-// MIT licensed. This build adds the tasks / notes / folders / reminders stores,
+// Copyright (c) 2026 Himanshu, MIT licensed — full licence text:
+// https://github.com/theonlyBatman-cave-bit/lagoon/blob/main/LICENSE
+// This build adds the tasks / notes / folders / reminders stores,
 // the file tray, safe storage (atomic writes, rotating backups, fail-closed
 // reads, JSON export) and the fullscreen auto-hide. See README.md for the list
 // of changes. The upstream copyright notice and MIT licence still apply.
