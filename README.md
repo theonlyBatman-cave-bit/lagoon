@@ -14,6 +14,14 @@ it gets out of the way during fullscreen video.
 
 ---
 
+## Screens
+
+| Tasks | Add a task |
+|---|---|
+| <img src="img/tasks-list.png" width="380"> | <img src="img/tasks-add.png" width="380"> |
+| **Notes** | **Volume mixer** |
+| <img src="img/notes-add.png" width="380"> | <img src="img/mixer.png" width="380"> |
+
 ## What this build adds
 
 - **Tasks** with done state, due times and reminders, saved between sessions
@@ -30,9 +38,12 @@ it gets out of the way during fullscreen video.
 ## Install
 
 1. Install [Windhawk](https://windhawk.net/).
-2. Open Windhawk → **Create new mod** → paste the contents of
-   `lagoon_wh_v1.cpp`, or use **Advanced → Install from file**.
+2. Open Windhawk → **Create new mod** → replace all the template text with the
+   contents of `lagoon-island-for-windows.wh.cpp`.
 3. Compile, then enable the mod.
+
+If you were running *Dynamic Island for Windows*, disable it first — otherwise
+two islands appear.
 
 Windows 10/11, 64-bit. The mod compiles inside Windhawk; no separate toolchain
 is needed.
@@ -64,6 +75,9 @@ What the storage layer guarantees:
 
 ## Known limitations
 
+- **Notifications on the island are off by default.** Windows toasts on the
+  island are still being fixed; turn them on in the mod settings if you want
+  to try them. Task reminders are separate and work.
 - **Hooking Explorer's tray is fragile.** Windows feature updates change those
   internals without notice. If tray icons misbehave after an update, disable
   that module first.
